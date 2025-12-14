@@ -1,0 +1,17 @@
+server:
+  port: 8094
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5436/appointments_db
+    username: appointments_user
+    password: secret
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+
+spring.kafka.bootstrap-servers: kafka:9092
